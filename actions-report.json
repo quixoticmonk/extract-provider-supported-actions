@@ -35,6 +35,9 @@
   "nxos": [
     "nxos_save_config"
   ],
+  "cloudflare": [
+    "cloudflare_zero_trust_access_service_token_refresh"
+  ],
   "clumio": [
     "clumio_restore_dynamodb_table"
   ],
@@ -147,6 +150,9 @@
     "ztna_tenant_start_offboarding",
     "ztna_tenant_start_onboarding"
   ],
+  "everpure-azure": [
+    "everpure_azure_create_platform_console_ssh_user"
+  ],
   "scaleway": [
     "scaleway_apple_silicon_reboot_server",
     "scaleway_baremetal_server_action",
@@ -210,5 +216,15 @@
     "tencentcloud_teo_apply_free_certificate",
     "tencentcloud_teo_confirm_origin_acl_update",
     "tencentcloud_teo_plan_for_zone"
+  ],
+  "vergeio": [
+    "vergeio_network_apply",
+    "vergeio_tenant_clone",
+    "vergeio_tenant_node_migrate",
+    "vergeio_tenant_node_power",
+    "vergeio_tenant_reset",
+    "vergeio_tenant_snapshot",
+    "vergeio_vm_power",
+    "vergeio_vm_snapshot"
   ]
 }

@@ -27,6 +27,9 @@ terraform {
     bufo = {
       source = "austinvalle/bufo"
     }
+    cloudflare = {
+      source = "cloudflare/cloudflare"
+    }
     clumio = {
       source = "clumio-code/clumio"
     }
@@ -35,6 +38,9 @@ terraform {
     }
     elastic = {
       source = "elastic/elasticstack"
+    }
+    everpure-azure = {
+      source = "PureStorage-OpenConnect/everpure-azure"
     }
     fivetran = {
       source = "fivetran/fivetran"
@@ -48,6 +54,9 @@ terraform {
     google-beta = {
       source = "hashicorp/google-beta"
     }
+/*    google-nightly = {
+      source = "hashicorp/google-nightly"
+    } */
     hcloud = {
       source = "hetznercloud/hcloud"
     }
@@ -93,11 +102,14 @@ terraform {
     terracurl = {
       source = "devops-rob/terracurl"
     }
+    tfcoremock = {
+      source = "hashicorp/tfcoremock"
+    }
     tfe = {
       source = "hashicorp/tfe"
     }
-    tfcoremock = {
-      source = "hashicorp/tfcoremock"
+    vergeio = {
+      source = "verge-io/vergeio"
     }
   }
 }
