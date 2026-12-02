@@ -1,5 +1,9 @@
 {
   "akamai": [
+    "akamai_cloudcertificates_delete_generation",
+    "akamai_cloudcertificates_renew",
+    "akamai_cloudcertificates_replace_staging",
+    "akamai_cloudcertificates_rollback",
     "akamai_cps_force_certificate_renewal"
   ],
   "alicloud": [
@@ -30,6 +34,9 @@
   ],
   "nxos": [
     "nxos_save_config"
+  ],
+  "cloudflare": [
+    "cloudflare_zero_trust_access_service_token_refresh"
   ],
   "clumio": [
     "clumio_restore_dynamodb_table"
@@ -73,8 +80,12 @@
     "azurerm_virtual_machine_power",
     "azurerm_web_app_set_slot_distribution"
   ],
-  "google": [],
-  "google-beta": [],
+  "google": [
+    "google_compute_instance_reset"
+  ],
+  "google-beta": [
+    "google_compute_instance_reset"
+  ],
   "local": [
     "local_command"
   ],
@@ -93,7 +104,8 @@
   ],
   "ibm": [
     "ibm_code_engine_build_run",
-    "ibm_container_vpc_bare_metal_worker_reload"
+    "ibm_container_vpc_bare_metal_worker_reload",
+    "ibm_container_vpc_worker_reload"
   ],
   "juju": [
     "juju_enable_ha"
@@ -138,12 +150,19 @@
     "ztna_tenant_start_offboarding",
     "ztna_tenant_start_onboarding"
   ],
+  "everpure-azure": [
+    "everpure_azure_create_platform_console_ssh_user"
+  ],
   "scaleway": [
     "scaleway_apple_silicon_reboot_server",
     "scaleway_baremetal_server_action",
     "scaleway_block_export_snapshot",
     "scaleway_cockpit_grafana_sync_data_sources",
     "scaleway_cockpit_trigger_test_alert",
+    "scaleway_dataorchestrator_workflow_pause",
+    "scaleway_dataorchestrator_workflow_resume",
+    "scaleway_dataorchestrator_workflow_start",
+    "scaleway_dataorchestrator_workflow_terminate",
     "scaleway_iam_update_saml_configuration",
     "scaleway_instance_create_snapshot",
     "scaleway_instance_export_snapshot",
@@ -166,6 +185,7 @@
     "scaleway_rdb_read_replica_reset",
     "scaleway_s2s_vpn_connection_disable_route_propagation",
     "scaleway_s2s_vpn_connection_enable_route_propagation",
+    "scaleway_tem_update_offer_subscription",
     "scaleway_vpc_public_gateway_refresh_ssh_keys"
   ],
   "stripe": [
@@ -187,10 +207,24 @@
     "tencentcloud_bdrc_run_copy_pair_tasks",
     "tencentcloud_dlc_initialize_tc_lake",
     "tencentcloud_kms_instance",
+    "tencentcloud_makers_deployment",
     "tencentcloud_mongodb_restore_db_instance",
     "tencentcloud_organization_provision_role_configuration",
+    "tencentcloud_redis_valkey_module",
     "tencentcloud_ssl_upload_certificate_instance",
     "tencentcloud_ssm_service",
-    "tencentcloud_teo_confirm_origin_acl_update"
+    "tencentcloud_teo_apply_free_certificate",
+    "tencentcloud_teo_confirm_origin_acl_update",
+    "tencentcloud_teo_plan_for_zone"
+  ],
+  "vergeio": [
+    "vergeio_network_apply",
+    "vergeio_tenant_clone",
+    "vergeio_tenant_node_migrate",
+    "vergeio_tenant_node_power",
+    "vergeio_tenant_reset",
+    "vergeio_tenant_snapshot",
+    "vergeio_vm_power",
+    "vergeio_vm_snapshot"
   ]
 }
